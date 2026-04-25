@@ -2,5 +2,5 @@ Archivable: true
 Capabilities: ""
 ClassName: ServerScriptService
 Name: ServerScriptService
-Parent: Place2
+Parent: Place1
 Sandboxed: false

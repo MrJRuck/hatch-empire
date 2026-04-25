@@ -2,5 +2,5 @@ Archivable: true
 Capabilities: ""
 ClassName: ReplicatedStorage
 Name: ReplicatedStorage
-Parent: Place2
+Parent: Place1
 Sandboxed: false

@@ -1,0 +1,10 @@
+ServerHost: localhost
+ServerPort: 6969
+PropertiesName: __Properties__
+AttributesName: __Attributes__
+TagsName: __Tags__
+SourceName: __Source__
+PropertiesFileExtension: yaml
+SourceFileExtension: luau
+FoldersUseInstanceName: true
+

@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: Folder
+Name: RemoteEvents
+Parent: ReplicatedStorage
+Sandboxed: false
+

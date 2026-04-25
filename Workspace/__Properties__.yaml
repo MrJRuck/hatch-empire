@@ -13,12 +13,12 @@ GlobalWind:
     Z: 0
 Gravity: 196.1999969482422
 InsertPoint:
-    X: -11
+    X: 7
     "Y": 0.5
-    Z: -2.000001907348633
+    Z: 3
 ModelStreamingMode: Enum.ModelStreamingMode.Default
 Name: Workspace
-Parent: Place2
+Parent: Place1
 PrimaryPart: nil
 Retargeting: Enum.AnimatorRetargetingMode.Default
 Sandboxed: false

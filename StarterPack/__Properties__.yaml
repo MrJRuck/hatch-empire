@@ -2,5 +2,5 @@ Archivable: true
 Capabilities: ""
 ClassName: StarterPack
 Name: StarterPack
-Parent: Place2
+Parent: Place1
 Sandboxed: false

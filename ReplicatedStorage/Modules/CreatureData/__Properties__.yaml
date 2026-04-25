@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: ModuleScript
+Name: CreatureData
+Parent: Modules
+Sandboxed: false
+

@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: RemoteEvent
+Name: InventorySync
+Parent: RemoteEvents
+Sandboxed: false
+

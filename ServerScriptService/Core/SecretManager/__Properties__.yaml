@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: ModuleScript
+Name: SecretManager
+Parent: Core
+Sandboxed: false
+

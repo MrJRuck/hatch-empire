@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: ModuleScript
+Name: EventManager
+Parent: Events
+Sandboxed: false
+

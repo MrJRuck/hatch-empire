@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: LocalScript
+Name: InventoryUI
+Parent: UI
+Sandboxed: false
+

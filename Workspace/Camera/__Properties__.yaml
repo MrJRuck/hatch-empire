@@ -1,25 +1,25 @@
 Archivable: true
 CFrame:
     Orientation:
-        R00: -0.7061508893966675
-        R01: 0.3129657804965973
-        R02: -0.6351404190063477
-        R10: 1.4901162970204496e-08
-        R11: 0.8970131874084473
-        R12: 0.4420037269592285
-        R20: 0.7080613970756531
-        R21: 0.31212133169174194
-        R22: -0.6334266662597656
+        R00: 0.14317332208156586
+        R01: 0.4858047664165497
+        R02: -0.8622615933418274
+        R10: 3.725290742551124e-09
+        R11: 0.8712373971939087
+        R12: 0.49086180329322815
+        R20: 0.9896976351737976
+        R21: -0.07027831673622131
+        R22: 0.124737948179245
     Position:
-        X: -19.696094512939453
-        "Y": 14.09162425994873
-        Z: -19.30388641357422
+        X: -3.031313419342041
+        "Y": 14.789905548095703
+        Z: -3.549502372741699
 CameraSubject: nil
 CameraType: Enum.CameraType.Fixed
 Capabilities: ""
 ClassName: Camera
 DiagonalFieldOfView: 137.6249542236328
-FieldOfView: 70
+FieldOfView: 53.22160339355469
 FieldOfViewMode: Enum.FieldOfViewMode.Vertical
 Focus:
     Orientation:
@@ -33,12 +33,12 @@ Focus:
         R21: 0
         R22: 1
     Position:
-        X: -18.425813674926758
-        "Y": 13.207616806030273
-        Z: -18.037033081054688
+        X: -1.3067865371704102
+        "Y": 13.80817985534668
+        Z: -3.798978805541992
 HeadLocked: true
 HeadScale: 1
-MaxAxisFieldOfView: 110.64962768554688
+MaxAxisFieldOfView: 113.52734375
 Name: Camera
 Parent: Workspace
 Sandboxed: false

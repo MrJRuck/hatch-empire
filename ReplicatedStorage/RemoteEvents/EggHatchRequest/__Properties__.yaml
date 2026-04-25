@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: RemoteEvent
+Name: EggHatchRequest
+Parent: RemoteEvents
+Sandboxed: false
+

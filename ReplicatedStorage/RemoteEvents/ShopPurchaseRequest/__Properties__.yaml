@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: RemoteEvent
+Name: ShopPurchaseRequest
+Parent: RemoteEvents
+Sandboxed: false
+

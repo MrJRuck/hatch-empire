@@ -23,6 +23,6 @@ LoadCharacterAppearance: true
 LuaCharacterController: Enum.CharacterControlMode.Default
 Name: StarterPlayer
 NameDisplayDistance: 100
-Parent: Place2
+Parent: Place1
 Sandboxed: false
 UserEmotesEnabled: true

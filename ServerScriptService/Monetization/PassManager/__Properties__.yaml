@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: ModuleScript
+Name: PassManager
+Parent: Monetization
+Sandboxed: false
+

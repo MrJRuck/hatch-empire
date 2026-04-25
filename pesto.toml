@@ -1,0 +1,12 @@
+#
+# Pesto mapping for Pet Empire (local source of truth).
+#
+
+[places]
+game = "."
+
+[sourcemap]
+"ServerScriptService" = "ServerScriptService"
+"ReplicatedStorage" = "ReplicatedStorage"
+"StarterPlayer/StarterPlayerScripts" = "StarterPlayer/StarterPlayerScripts"
+

@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: Folder
+Name: Core
+Parent: ServerScriptService
+Sandboxed: false
+

@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: RemoteEvent
+Name: IslandUnlockRequest
+Parent: RemoteEvents
+Sandboxed: false
+

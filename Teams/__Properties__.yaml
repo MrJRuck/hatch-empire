@@ -2,5 +2,5 @@ Archivable: true
 Capabilities: ""
 ClassName: Teams
 Name: Teams
-Parent: Place2
+Parent: Place1
 Sandboxed: false

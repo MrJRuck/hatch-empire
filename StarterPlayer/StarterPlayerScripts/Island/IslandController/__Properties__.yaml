@@ -1,0 +1,7 @@
+Archivable: true
+Capabilities: ""
+ClassName: LocalScript
+Name: IslandController
+Parent: Island
+Sandboxed: false
+

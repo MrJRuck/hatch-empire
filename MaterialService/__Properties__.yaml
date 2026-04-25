@@ -2,5 +2,5 @@ Archivable: true
 Capabilities: ""
 ClassName: MaterialService
 Name: MaterialService
-Parent: Place2
+Parent: Place1
 Sandboxed: false
