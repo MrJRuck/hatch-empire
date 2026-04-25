@@ -1,4 +1,4 @@
-# Pet Empire
+# Hatch Empire
 
 A Roblox pet simulator/tycoon with egg hatching, pet collecting, offline earnings, and a hub world.
 
