@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+
+You are assisting with a Roblox game called Hatch Empire built in Luau.
+
+ARCHITECTURE:
+- ServerScriptService: all server logic (EggManager, IncomeManager, PlayerDataManager, SecretManager)
+- ReplicatedStorage: shared ModuleScripts (EggData, CreatureData, Constants)
+- StarterPlayerScripts: client UI logic only
+- Never trust the client for currency, rarity rolls, or secret checks — all authoritative logic is server-side only
+
+LANGUAGE & STYLE:
+- Luau only (not JavaScript or Python)
+- Use ModuleScript pattern for all data and managers
+- Use RemoteEvents for client↔server communication, never RemoteFunctions for economy actions
+- Always use task.wait() not wait(), task.spawn() not spawn()
+
+GAME CONTEXT:
+- Pet simulator / tycoon hybrid
+- Players hatch eggs → assign creatures to income stations → earn coins passively
+- 5 islands with increasing income multipliers (1x to 50x)
+- Offline earnings saved via DataStore on SessionEnd, calculated on rejoin
+- Secret pets: RNG secrets (1/1000), Condition+Salt secrets (UserId + RotatingSalt formula), Time-Locked secrets
+
+MONETIZATION (never gate content, only accelerate):
+- Game Passes: Premium Empire Pass, Hatch Luck Pass, Egg Vault Upgrade, VIP Collector Pass, Whale Pass
+- Developer Products: Grand Keys, Coin Boosts, Gem Packs, Season Pass
+
+RULES:
+- Never suggest client-side currency storage
+- Always wrap DataStore calls in pcall()
+- Prefer server-side validation over client trust
+- Keep UI scripts thin — no game logic in LocalScripts

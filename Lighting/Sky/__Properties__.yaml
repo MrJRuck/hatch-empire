@@ -1,0 +1,30 @@
+Archivable: true
+Capabilities: ""
+CelestialBodiesShown: true
+ClassName: Sky
+MoonAngularSize: 11
+MoonTextureContent: Content{SourceType=Uri, Uri=rbxassetid://6444320592}
+MoonTextureId: rbxassetid://6444320592
+Name: Sky
+Parent: Lighting
+Sandboxed: false
+SkyboxBackContent: Content{SourceType=Uri, Uri=rbxassetid://6444884337}
+SkyboxBk: rbxassetid://6444884337
+SkyboxDn: rbxassetid://6444884785
+SkyboxDownContent: Content{SourceType=Uri, Uri=rbxassetid://6444884785}
+SkyboxFrontContent: Content{SourceType=Uri, Uri=rbxassetid://6444884337}
+SkyboxFt: rbxassetid://6444884337
+SkyboxLeftContent: Content{SourceType=Uri, Uri=rbxassetid://6444884337}
+SkyboxLf: rbxassetid://6444884337
+SkyboxOrientation:
+    X: 0
+    "Y": 0
+    Z: 0
+SkyboxRightContent: Content{SourceType=Uri, Uri=rbxassetid://6444884337}
+SkyboxRt: rbxassetid://6444884337
+SkyboxUp: rbxassetid://6412503613
+SkyboxUpContent: Content{SourceType=Uri, Uri=rbxassetid://6412503613}
+StarCount: 3000
+SunAngularSize: 11
+SunTextureContent: Content{SourceType=Uri, Uri=rbxassetid://6196665106}
+SunTextureId: rbxassetid://6196665106

@@ -1,0 +1,40 @@
+.DS_Store
+Thumbs.db
+
+# Roblox place/model files (keep these out of git)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Roblox Studio / plugin local files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+
+# Editor (keep workspace settings out of repo; allow extension recommendations)
+.vscode/*
+!.vscode/extensions.json
+
+# Luau LSP / Rojo sourcemap (often generated)
+sourcemap.json
+
+# Pesto
+.pesto_id
+
+# Secrets / env
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Node
+node_modules/
+
+# Logs / temp
+*.log
+*.tmp

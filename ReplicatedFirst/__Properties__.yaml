@@ -1,0 +1,6 @@
+Archivable: true
+Capabilities: ""
+ClassName: ReplicatedFirst
+Name: ReplicatedFirst
+Parent: Place2
+Sandboxed: false
